@@ -7,6 +7,10 @@ and this project follows Semantic Versioning while using pre-1.0 alpha releases.
 
 ## [Unreleased]
 
+### Changed
+
+- Updated the development lock file and the pinned GitHub Actions.
+
 ## [0.1.0a5] — 2026-05-25
 
 Dependabot batch.
